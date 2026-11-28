@@ -1,0 +1,50 @@
+[
+  {
+    "command": "ls -l -h /home/serik",
+    "stdout": "итого 12K\n-rw-r--r--. 1 serik serik 7,3K мая 11  2026 protonvpn-stable-release-1.0.4-1.noarch.rpm\n-rw-r--r--. 1 serik serik   32 окт 21 00:43 task-2.7z\ndrwxr-xr-x. 1 serik serik   50 сен 16 23:24 Видео\ndrwxr-xr-x. 1 serik serik    0 окт 17 22:42 Документы\ndrwxr-xr-x. 1 serik serik 2,4K ноя 27 15:58 Загрузки\ndrwxr-xr-x. 1 serik serik   50 сен 26 18:55 Изображения\ndrwxr-xr-x. 1 serik serik    0 авг 23 18:13 Музыка\ndrwxr-xr-x. 1 serik serik    0 авг 23 18:13 Общедоступные\ndrwxr-xr-x. 1 serik serik   20 ноя 21 12:54 Рабочий стол\ndrwxr-xr-x. 1 serik serik    0 авг 23 18:13 Шаблоны\n",
+    "stderr": "",
+    "returncode": 0
+  },
+  {
+    "command": "ls -a /home/serik",
+    "stdout": ".\n..\n.bash_history\n.bash_logout\n.bash_profile\n.bashrc\n.cache\n.config\n.copilot\n.dotnet\n.gitconfig\n.gtkrc-2.0\n.icons\n.java\n.klei\n.local\n.mono\n.nv\n.pki\nprotonvpn-stable-release-1.0.4-1.noarch.rpm\n.python_history\n.rembg\n.steam\n.steampath\n.steampid\n.streamlit\ntask-2.7z\n.var\n.vscode\n.vscode-shared\nВидео\nДокументы\nЗагрузки\nИзображения\nМузыка\nОбщедоступные\nРабочий стол\nШаблоны\n",
+    "stderr": "",
+    "returncode": 0
+  },
+  {
+    "command": "ls -l -h /home/serik",
+    "stdout": "итого 12K\n-rw-r--r--. 1 serik serik 7,3K мая 11  2026 protonvpn-stable-release-1.0.4-1.noarch.rpm\n-rw-r--r--. 1 serik serik   32 окт 21 00:43 task-2.7z\ndrwxr-xr-x. 1 serik serik   50 сен 16 23:24 Видео\ndrwxr-xr-x. 1 serik serik    0 окт 17 22:42 Документы\ndrwxr-xr-x. 1 serik serik 2,4K ноя 27 15:58 Загрузки\ndrwxr-xr-x. 1 serik serik   50 сен 26 18:55 Изображения\ndrwxr-xr-x. 1 serik serik    0 авг 23 18:13 Музыка\ndrwxr-xr-x. 1 serik serik    0 авг 23 18:13 Общедоступные\ndrwxr-xr-x. 1 serik serik   20 ноя 21 12:54 Рабочий стол\ndrwxr-xr-x. 1 serik serik    0 авг 23 18:13 Шаблоны\n",
+    "stderr": "",
+    "returncode": 0
+  },
+  {
+    "command": "ls -l -h /home/serik",
+    "stdout": "итого 12K\n-rw-r--r--. 1 serik serik 7,3K мая 11  2026 protonvpn-stable-release-1.0.4-1.noarch.rpm\n-rw-r--r--. 1 serik serik   32 окт 21 00:43 task-2.7z\ndrwxr-xr-x. 1 serik serik   50 сен 16 23:24 Видео\ndrwxr-xr-x. 1 serik serik    0 окт 17 22:42 Документы\ndrwxr-xr-x. 1 serik serik 2,4K ноя 27 15:58 Загрузки\ndrwxr-xr-x. 1 serik serik   50 сен 26 18:55 Изображения\ndrwxr-xr-x. 1 serik serik    0 авг 23 18:13 Музыка\ndrwxr-xr-x. 1 serik serik    0 авг 23 18:13 Общедоступные\ndrwxr-xr-x. 1 serik serik   20 ноя 21 12:54 Рабочий стол\ndrwxr-xr-x. 1 serik serik    0 авг 23 18:13 Шаблоны\n",
+    "stderr": "",
+    "returncode": 0
+  },
+  {
+    "command": "ls -l -h /home/serik",
+    "stdout": "итого 12K\n-rw-r--r--. 1 serik serik 7,3K мая 11  2026 protonvpn-stable-release-1.0.4-1.noarch.rpm\n-rw-r--r--. 1 serik serik   32 окт 21 00:43 task-2.7z\ndrwxr-xr-x. 1 serik serik   50 сен 16 23:24 Видео\ndrwxr-xr-x. 1 serik serik    0 окт 17 22:42 Документы\ndrwxr-xr-x. 1 serik serik 2,4K ноя 28 12:33 Загрузки\ndrwxr-xr-x. 1 serik serik   50 сен 26 18:55 Изображения\ndrwxr-xr-x. 1 serik serik    0 авг 23 18:13 Музыка\ndrwxr-xr-x. 1 serik serik    0 авг 23 18:13 Общедоступные\ndrwxr-xr-x. 1 serik serik   20 ноя 21 12:54 Рабочий стол\ndrwxr-xr-x. 1 serik serik    0 авг 23 18:13 Шаблоны\n",
+    "stderr": "",
+    "returncode": 0
+  },
+  {
+    "command": "ls -l -h /home/serik",
+    "stdout": "итого 12K\n-rw-r--r--. 1 serik serik 7,3K мая 11  2026 protonvpn-stable-release-1.0.4-1.noarch.rpm\n-rw-r--r--. 1 serik serik   32 окт 21 00:43 task-2.7z\ndrwxr-xr-x. 1 serik serik   50 сен 16 23:24 Видео\ndrwxr-xr-x. 1 serik serik    0 окт 17 22:42 Документы\ndrwxr-xr-x. 1 serik serik 2,4K ноя 28 12:33 Загрузки\ndrwxr-xr-x. 1 serik serik   50 сен 26 18:55 Изображения\ndrwxr-xr-x. 1 serik serik    0 авг 23 18:13 Музыка\ndrwxr-xr-x. 1 serik serik    0 авг 23 18:13 Общедоступные\ndrwxr-xr-x. 1 serik serik   20 ноя 21 12:54 Рабочий стол\ndrwxr-xr-x. 1 serik serik    0 авг 23 18:13 Шаблоны\n",
+    "stderr": "",
+    "returncode": 0
+  },
+  {
+    "command": "ls /home/serik",
+    "stdout": "protonvpn-stable-release-1.0.4-1.noarch.rpm\ntask-2.7z\nВидео\nДокументы\nЗагрузки\nИзображения\nМузыка\nОбщедоступные\nРабочий стол\nШаблоны\n",
+    "stderr": "",
+    "returncode": 0
+  },
+  {
+    "command": "ls -l -h /home/serik",
+    "stdout": "итого 12K\n-rw-r--r--. 1 serik serik 7,3K мая 11  2026 protonvpn-stable-release-1.0.4-1.noarch.rpm\n-rw-r--r--. 1 serik serik   32 окт 21 00:43 task-2.7z\ndrwxr-xr-x. 1 serik serik   50 сен 16 23:24 Видео\ndrwxr-xr-x. 1 serik serik    0 окт 17 22:42 Документы\ndrwxr-xr-x. 1 serik serik 2,4K ноя 28 12:33 Загрузки\ndrwxr-xr-x. 1 serik serik   50 сен 26 18:55 Изображения\ndrwxr-xr-x. 1 serik serik    0 авг 23 18:13 Музыка\ndrwxr-xr-x. 1 serik serik    0 авг 23 18:13 Общедоступные\ndrwxr-xr-x. 1 serik serik   20 ноя 21 12:54 Рабочий стол\ndrwxr-xr-x. 1 serik serik    0 авг 23 18:13 Шаблоны\n",
+    "stderr": "",
+    "returncode": 0
+  }
+]
