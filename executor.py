@@ -1,21 +1,62 @@
 import json
-import subprocess
 from pathlib import Path
+from urllib.parse import urlparse
+import httpx
 
 HISTORY_FILE = Path(__file__).resolve().parent / "data" / "history.json"
 
-def execute_command(argv, working_directory):
-    result = subprocess.run(argv, cwd=working_directory, capture_output=True,
-                            text=True, timeout=15, check=False)
-    return {"stdout": result.stdout, "stderr": result.stderr, "returncode": result.returncode}
+
+def _url(value):
+    parsed = urlparse((value or "").strip().rstrip("/"))
+    if parsed.scheme != "https" or not parsed.netloc:
+        raise ValueError("Agent URL must start with https://")
+    return (value or "").strip().rstrip("/")
+
+
+def _headers(token):
+    if not token or len(token) < 32:
+        raise ValueError("Agent token is missing or invalid")
+    return {"Authorization": f"Bearer {token}"}
+
+
+def get_agent_info(url, token):
+    response = httpx.get(_url(url) + "/health", headers=_headers(token), timeout=15)
+    response.raise_for_status()
+    return response.json()
+
+
+def resolve_directory(url, token, path, cwd):
+    response = httpx.post(
+        _url(url) + "/resolve-dir", headers=_headers(token),
+        json={"path": path, "cwd": cwd}, timeout=15,
+    )
+    response.raise_for_status()
+    return response.json()["path"]
+
+
+def execute_command(url, token, command, flags, arguments, cwd):
+    response = httpx.post(
+        _url(url) + "/execute", headers=_headers(token),
+        json={"command": command, "flags": flags, "arguments": arguments, "cwd": cwd},
+        timeout=18,
+    )
+    response.raise_for_status()
+    return response.json()
+
 
 def load_history():
-    if not HISTORY_FILE.exists(): return []
-    try: return json.loads(HISTORY_FILE.read_text(encoding="utf-8"))
-    except (json.JSONDecodeError, OSError): return []
+    if not HISTORY_FILE.exists():
+        return []
+    try:
+        return json.loads(HISTORY_FILE.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError):
+        return []
+
 
 def save_history(item):
     HISTORY_FILE.parent.mkdir(parents=True, exist_ok=True)
     history = load_history()
     history.append(item)
-    HISTORY_FILE.write_text(json.dumps(history[-100:], ensure_ascii=False, indent=2), encoding="utf-8")
+    HISTORY_FILE.write_text(
+        json.dumps(history[-100:], ensure_ascii=False, indent=2), encoding="utf-8"
+    )
