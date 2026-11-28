@@ -1,5 +1,6 @@
 # Local Agent architecture
 
+
 ## Why a Local Agent is required
 
 The current Streamlit app runs Python on the Streamlit host. Therefore, `subprocess.run()` in `executor.py` executes on that host, not on the visitor's computer. A browser page cannot directly launch arbitrary terminal commands on the visitor's machine.
