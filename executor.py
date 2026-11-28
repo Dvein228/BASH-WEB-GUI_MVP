@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 from urllib.parse import urlparse
+
 import httpx
 
 HISTORY_FILE = Path(__file__).resolve().parent / "data" / "history.json"
@@ -8,8 +9,18 @@ HISTORY_FILE = Path(__file__).resolve().parent / "data" / "history.json"
 
 def _url(value):
     parsed = urlparse((value or "").strip().rstrip("/"))
-    if parsed.scheme != "https" or not parsed.netloc:
-        raise ValueError("Agent URL must start with https://")
+    host = (parsed.hostname or "").lower()
+    if (
+        parsed.scheme != "https"
+        or not host.endswith(".trycloudflare.com")
+        or parsed.username
+        or parsed.password
+        or parsed.port not in (None, 443)
+        or parsed.path not in ("", "/")
+        or parsed.query
+        or parsed.fragment
+    ):
+        raise ValueError("Для тестового режиму потрібна HTTPS-адреса *.trycloudflare.com")
     return (value or "").strip().rstrip("/")
 
 
